@@ -46,6 +46,7 @@ To do: facilities, books, etc etc.
 
 ## Progression & Quest Book
 - Follow it. Check here first for information about things that you're doing or things that you plan to do. It does an excellent job of spelling out progression
+
 {% warning %}
 
 **Warning:**The quest book suggests that you want to automate production of things as you go. I **cannot stress enough** that you want to do this.
