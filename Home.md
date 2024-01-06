@@ -47,8 +47,11 @@ To do: facilities, books, etc etc.
 ## Progression & Quest Book
 - Follow it. Check here first for information about things that you're doing or things that you plan to do. It does an excellent job of spelling out progression
 {% warning %}
+
 **Warning:**The quest book suggests that you want to automate production of things as you go. I **cannot stress enough** that you want to do this.
+
 {% endwarning %}
+
 Check the [Modern Industrialisation Wiki](https://unofficial-modern-industrialization.fandom.com/wiki/Modern_Industrialization_Guide_Book).
 [This gentleman](https://www.youtube.com/watch?v=uG0QIOPmBaA&list=PLjMDVXkLIQ36s3X731wi-3E3R3i1iZqAS) also has a pretty good series on MI. It's not *exactly* the Statech pack, but it's close.
 ## Ore Generation
