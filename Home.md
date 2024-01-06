@@ -4,11 +4,13 @@ Welcome to the statech-server wiki!
 
 # Purpose
 ---
-
+To have fun.
 ---
 # Mod pack
 ---
-
+Statech Industry - part tech, part magic (I assume magic, I haven't done it lol). Consider it GregTech for Neanderthals (please someone ask me to make a Gregtech server, it definitely probably won't be a disaster.
+[Curseforge Page](https://www.curseforge.com/minecraft/modpacks/statech-industry)
+[Github Page](https://github.com/TheStaticVoid/StaTech-Industry)
 ---
 # Connection Guide
 ---
