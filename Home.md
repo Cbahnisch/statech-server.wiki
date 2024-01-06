@@ -16,7 +16,7 @@ Statech Industry - part tech, part magic (I assume magic, I haven't done it lol)
 
 **TL;DR**
 - Install TailScale, which is a VPN sort of deal that lets us get around the issue of juggling static IPs and suchlike.  
->[!NOTE] How to do that
+>[!NOTE]
 >[Windows Instructions](https://tailscale.com/download/windows)  
 >[Mac Instructions](https://tailscale.com/download/mac)  
 >[Linux Instructions](https://tailscale.com/download/linux)
