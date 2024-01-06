@@ -13,11 +13,16 @@ Statech Industry - part tech, part magic (I assume magic, I haven't done it lol)
 [Github Page](https://github.com/TheStaticVoid/StaTech-Industry)
 
 # Connection Guide
----
-**TL;DR**
-- 
 
----
+**TL;DR**
+- Install TailScale, which is a VPN sort of deal that lets us get around the issue of juggling static IPs and suchlike.  
+>[!NOTE] How to do that
+>[Windows Instructions](https://tailscale.com/download/windows)  
+>[Mac Instructions](https://tailscale.com/download/mac)  
+>[Linux Instructions](https://tailscale.com/download/linux)
+-
+
+
 # Voice Chat Setup
 ---
 - Voice chat exists on the server. We're currently using SimpleVoiceChat, which is piss easy and should *in theory* work out of the box. As an added bonus, it's also location/proximity based, so there's no issues around everyone and their dog talking shit at the same time. Hopefully, this encourages shared play, visiting of bases, and collaborative work.
