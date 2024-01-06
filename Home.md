@@ -16,11 +16,16 @@ Statech Industry - part tech, part magic (I assume magic, I haven't done it lol)
 
 **TL;DR**
 - Install TailScale, which is a VPN sort of deal that lets us get around the issue of juggling static IPs and suchlike.  
->[!NOTE]
+>[!TIP]
 >[Windows Instructions](https://tailscale.com/download/windows)  
 >[Mac Instructions](https://tailscale.com/download/mac)  
 >[Linux Instructions](https://tailscale.com/download/linux)
--
+- Ask big boy Papa Chris for a share link to the VPN.
+- Ask big boy Papa Chris for the IP.
+- Smash those into the minecraft multiplayer interface and enjoy punching trees.
+>[!Note]
+> I'm looking in to making sure those don't change so that you're able to just save the server and log on at your leisure. No promises. It's fiddly. Also power isn't free.
+> I'll also look into some method for spinning the server up remotely if requested. Again, no promises.
 
 
 # Voice Chat Setup
