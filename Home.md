@@ -12,6 +12,19 @@ Welcome to the statech-server wiki!
 ---
 # Connection Guide
 ---
+**TL;DR**
+- 
+
+---
+# Voice Chat Setup
+---
+- Voice chat exists on the server. We're currently using SimpleVoiceChat, which is piss easy and should *in theory* work out of the box. As an added bonus, it's also location/proximity based, so there's no issues around everyone and their dog talking shit at the same time. Hopefully, this encourages shared play, visiting of bases, and collaborative work.
+- Failing that, it encourages talking shit without bothering anyone else.
+**Making sure it works**
+You'll want to do the following:
+1. Bind a key for voice chat settings
+2. Bind a friendlier key for push to talk.
+3. Use voice chat settings (with the key you bound previously) to make sure that microphone gain etc is set up properly. It appears to be *very* quiet initially.
 
 ---
 # Key Bindings
